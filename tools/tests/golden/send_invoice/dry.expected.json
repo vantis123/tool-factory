@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "dry_run": true,
+  "plan": {
+    "action": "invoice.create",
+    "customer": "demo@example.com",
+    "amount_cents": 4900,
+    "currency": "usd",
+    "description": "Invoice for demo@example.com \u2014 $49.00"
+  }
+}
